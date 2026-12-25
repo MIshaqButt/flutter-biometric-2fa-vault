@@ -1,0 +1,26 @@
+name: flutter_biometric_2fa_vault
+description: Offline RFC 6238 TOTP 2FA authenticator engine & secret vault with zero runtime dependencies and native Kotlin/Swift screenshot-blocking MethodChannels.
+version: 1.0.0
+homepage: https://mishaqbutt-portfolio.vercel.app
+repository: https://github.com/MIshaqButt/flutter-biometric-2fa-vault
+issue_tracker: https://github.com/MIshaqButt/flutter-biometric-2fa-vault/issues
+topics:
+  - flutter
+  - security
+  - totp
+  - 2fa
+  - biometrics
+  - privacy
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+  flutter: ">=3.19.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
